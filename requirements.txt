@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-openai
+pydantic
+langchain-ollama
+neo4j
